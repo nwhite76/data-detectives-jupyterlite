@@ -1,0 +1,817 @@
+age_band,day,arrival_time,stage,genre,ticket_type,queue_minutes,rating,travel_method,amount_spent
+45+,Saturday,10:30,Main Stage,Dance,Standard,21,,Walk,53.66
+35-44,Friday,13:00,Main Stage,Dance,Standard,42,4,Walk,37.79
+19-24,Friday,14:45,Main Stage,Hip Hop,Standard,30,4.6,Train,33.55
+19-24,Saturday,13:15,Main Stage,Electronic,Standard,34,3.8,Car,33.62
+13-15,Saturday,13:30,Hip Hop Hub,Electronic,Day Pass,31,3,Walk,10.95
+45+,Friday,17:00,Indie Arena,Electronic,Weekend,13,3.5,Walk,47.66
+16-18,Friday,11:15,Emerging Artists Tent,Pop,Standard,10,3.3,Bike,68.38
+16-18,Saturday,14:30,Main Stage,Rock,Weekend,16,4.1,Car,16.35
+19-24,Saturday,12:15,Main Stage,Indie,VIP,13,4.2,Bus,21.28
+19-24,Sunday,15:15,Emerging Artists Tent,Electronic,Day Pass,21,3.7,Bus,36.75
+25-34,Friday,17:30,Main Stage,Indie,Day Pass,-15,5,Train,41.76
+35-44,Saturday,12:30,Hip Hop Hub,Indie,Day Pass,9,4.6,Bus,20.02
+13-15,Friday,18:45,Main Stage,Pop,VIP,19,2.9,Train,18.09
+25-34,Sunday,13:00,Dance Dome,Hip Hop,Weekend,51,4.5,Walk,45.08
+19-24,Sunday,10:00,Hip Hop Hub,Hip Hop,Weekend,17,3.9,Car,15.39
+19-24,Saturday,12:00,VR Experience,Hip-Hop,VIP,12,3.8,Walk,61.03
+35-44,Sunday,16:30,Emerging Artists Tent,Hip Hop,VIP,20,3,Train,47.83
+13-15,Saturday,12:00,Hip Hop Hub,Indie,Standard,14,3.7,Bus,53.01
+35-44,Sunday,16:30,Main Stage,Dance,Standard,26,4.7,Car,26.89
+35-44,Sunday,15:15,Main Stage,Indie,VIP,15,4.3,Bus,59.56
+45+,Saturday,14:15,Gaming Zone,Electronic,VIP,14,4,Bus,22.09
+25-34,Saturday,14:30,Dance Dome,Hip Hop,Standard,28,4.6,Train,66.41
+13-15,Friday,13:15,Hip Hop Hub,Pop,Standard,29,,Train,48.51
+19-24,Friday,10:30,Main Stage,Dance,Day Pass,12,4.3,Train,69.68
+25-34,Saturday,14:45,Main Stage,Indie,VIP,17,5,Car,5
+45+,Friday,13:45,Dance Dome,Electronic,Standard,420,4.2,Car,36.62
+35-44,Friday,14:00,Main Stage,Dance,Day Pass,18,2.9,Train,38.05
+25-34,Saturday,12:15,Gaming Zone,Pop,Standard,20,5,Car,32.67
+16-18,Saturday,14:00,VR Experience,Electronic,VIP,11,3.8,Bike,58.48
+25-34,Saturday,12:45,Gaming Zone,Dance,Standard,20,3.8,Bike,51.24
+45+,Saturday,15:45,Main Stage,Hip-Hop,Day Pass,18,4.7,Train,29.36
+13-15,Friday,12:00,Hip Hop Hub,Hip Hop,Weekend,15,3.9,Car,15.66
+13-15,Friday,13:15,Main Stage,Hip Hop,VIP,32,,Car,42.09
+16-18,Saturday,14:15,Dance Dome,Hip Hop,Standard,36,3.3,Walk,34.43
+45+,Friday,14:30,VR Experience,Dance,Weekend,15,3.6,Train,39.1
+13-15,Saturday,12:30,Indie Arena,Electronic,Standard,21,5,Bike,45.14
+35-44,Saturday,14:00,Main Stage,Dance,Weekend,20,4.1,Train,7.46
+25-34,Sunday,16:15,Dance Dome,Dance,Weekend,37,4.1,Walk,86.34
+19-24,Sunday,15:00,Hip Hop Hub,Hip Hop,Standard,16,4.3,Train,41.38
+16-18,Saturday,16:15,Main Stage,Hip Hop,Weekend,8,4.8,Train,55.53
+13-15,Saturday,16:45,Main Stage,Electronic,Standard,24,3.6,Bike,67.25
+19-24,Sunday,10:30,Emerging Artists Tent,Hip-Hop,VIP,6,4.5,Bike,81.43
+16-18,Saturday,13:00,Main Stage,Hip-Hop,Standard,22,3.8,Bus,43.79
+13-15,Saturday,12:15,Main Stage,Rock,Weekend,13,3.2,Train,43.23
+25-34,Saturday,14:30,Emerging Artists Tent,Electronic,VIP,9,4.4,Train,25.45
+16-18,Sunday,18:15,Gaming Zone,Pop,Weekend,30,3.6,Bike,36.2
+45+,Sunday,16:15,Main Stage,Electronic,Standard,24,3.4,Bike,46.09
+19-24,Sunday,16:15,Main Stage,Indie,Weekend,28,3.1,Train,45.32
+13-15,Friday,14:45,Dance Dome,Electronic,Weekend,40,4.6,Bus,19.73
+19-24,Saturday,13:30,VR Experience,Pop,VIP,19,4.4,Walk,47.35
+45+,Sunday,12:00,Hip Hop Hub,Rock,Weekend,20,4.3,Bike,29.76
+19-24,Saturday,13:45,Gaming Zone,Dance,Standard,31,4.3,Bike,29.14
+45+,Friday,17:15,Dance Dome,Pop,Weekend,52,4.4,Walk,20.56
+25-34,Saturday,16:30,Indie Arena,Hip-Hop,Weekend,23,3.5,Bike,56.17
+45+,Saturday,14:15,Dance Dome,Indie,VIP,47,3.6,Walk,59.34
+25-34,Saturday,13:00,Dance Dome,Dance,Weekend,53,4.6,Bike,76.14
+45+,Saturday,14:45,Emerging Artists Tent,Electronic,VIP,16,3.6,Car,25.99
+16-18,Saturday,14:30,Main Stage,Electronic,Weekend,11,4.1,Train,48.14
+35-44,Sunday,12:00,Main Stage,Indie,Standard,20,4.6,Bike,42.23
+25-34,Saturday,14:15,Hip Hop Hub,Indie,Day Pass,29,3.9,Train,90.96
+16-18,Friday,14:00,Emerging Artists Tent,Dance,Day Pass,23,3.6,Car,22.72
+25-34,Saturday,17:00,Indie Arena,Electronic,Weekend,21,4,Bike,54.85
+25-34,Saturday,14:45,Emerging Artists Tent,Hip Hop,VIP,21,4.1,Bike,26.76
+25-34,Saturday,15:30,Emerging Artists Tent,Hip Hop,VIP,5,3.8,Bus,57.42
+35-44,Saturday,14:15,Main Stage,Rock,Standard,19,3.4,Train,45.12
+25-34,Friday,13:15,Hip Hop Hub,Pop,Day Pass,33,3.6,Bus,44.77
+35-44,Saturday,13:15,Emerging Artists Tent,Indie,Standard,30,3.4,Walk,48.44
+25-34,Saturday,10:30,Main Stage,Indie,VIP,22,4.7,Bike,60.97
+45+,Friday,13:00,Dance Dome,Hip-Hop,Day Pass,38,3.5,Train,51.27
+35-44,Sunday,17:00,Gaming Zone,Hip Hop,Standard,22,4.4,Car,111.35
+25-34,Saturday,12:45,Main Stage,Rock,Weekend,22,4.8,Train,59.17
+25-34,Saturday,13:45,Main Stage,Electronic,Weekend,35,3.9,Car,55.66
+16-18,Saturday,15:00,Food Court,Rock,Standard,11,4,Car,33.26
+16-18,Sunday,17:15,Emerging Artists Tent,Hip Hop,VIP,18,5,Train,8.39
+19-24,Saturday,11:15,Indie Arena,Rock,VIP,23,3.1,Walk,33.51
+19-24,Saturday,15:00,Emerging Artists Tent,Dance,Standard,26,4.1,Walk,22.6
+16-18,Friday,13:45,Dance Dome,Hip-Hop,Standard,44,4.5,Walk,28.85
+45+,Saturday,14:00,Hip Hop Hub,Rock,Standard,19,,Walk,30.27
+35-44,Sunday,13:45,Hip Hop Hub,Pop,Weekend,47,4.5,Car,5.55
+45+,Sunday,15:00,Dance Dome,Rock,Day Pass,39,3.7,Train,57.34
+25-34,Saturday,15:30,Hip Hop Hub,Hip Hop,Day Pass,11,4,Bike,51.09
+13-15,Sunday,14:30,Gaming Zone,Electronic,Weekend,24,3.4,Bike,35.98
+19-24,Friday,13:45,Dance Dome,Indie,VIP,46,3.7,Bike,73.78
+45+,Friday,15:30,Main Stage,Hip Hop,Weekend,21,3.3,Walk,58.52
+25-34,Friday,17:00,Main Stage,Indie,VIP,34,4.7,Bike,14.65
+25-34,Saturday,13:00,Main Stage,Dance,VIP,26,4.9,Bus,29.26
+35-44,Saturday,13:30,Dance Dome,Hip-Hop,Weekend,53,4.6,Bus,25.32
+16-18,Sunday,12:30,Main Stage,Hip-Hop,Weekend,17,2.2,Car,23.56
+25-34,Sunday,18:15,Main Stage,Hip-Hop,Weekend,15,3.4,Walk,71.38
+16-18,Sunday,13:30,Food Court,Electronic,Weekend,18,3.8,Train,44.35
+35-44,Saturday,13:15,Main Stage,Pop,Weekend,41,3.2,Train,62.94
+19-24,Saturday,15:00,Gaming Zone,Hip Hop,Day Pass,18,3.5,Bike,50.32
+25-34,Saturday,12:00,Main Stage,Electronic,Standard,19,3.7,Car,43.26
+35-44,Saturday,11:00,Main Stage,Electronic,Weekend,14,4.2,Car,53.92
+35-44,Sunday,11:45,Hip Hop Hub,Electronic,VIP,30,3.4,Walk,80.39
+19-24,Saturday,17:30,Gaming Zone,Indie,Standard,2,4,Walk,52.59
+45+,Sunday,11:15,Hip Hop Hub,Rock,Standard,20,3.7,Train,38.25
+45+,Friday,14:15,Main Stage,Indie,Day Pass,14,3.7,Bus,57.29
+13-15,Friday,13:30,Hip Hop Hub,Indie,VIP,32,3.7,Bus,58.19
+16-18,Sunday,14:15,Dance Dome,Hip Hop,VIP,40,4.6,Bus,53.33
+45+,Sunday,11:15,Emerging Artists Tent,Hip Hop,Weekend,11,3.8,Bike,55.45
+35-44,Friday,14:45,VR Experience,Hip Hop,Day Pass,22,4.1,Bike,44.11
+19-24,Friday,10:45,Hip Hop Hub,Hip Hop,Standard,28,3.7,Car,51.85
+19-24,Friday,14:00,Food Court,Hip-Hop,Standard,16,4,Train,61.78
+25-34,Saturday,14:30,Main Stage,Hip Hop,Day Pass,24,4.6,Car,65.5
+16-18,Saturday,13:30,Hip Hop Hub,Electronic,Weekend,30,4.5,Bike,36.42
+13-15,Saturday,13:45,Emerging Artists Tent,Hip Hop,Day Pass,32,4,Car,43.75
+13-15,Saturday,13:45,Gaming Zone,Electronic,Day Pass,34,3.6,Bike,79.66
+13-15,Friday,13:45,Hip Hop Hub,Electronic,VIP,21,3.4,Bus,62.85
+13-15,Saturday,17:45,Gaming Zone,Indie,Standard,24,4.5,Walk,53.31
+25-34,Sunday,14:30,Indie Arena,Hip Hop,Standard,17,3.6,Train,43.36
+16-18,Sunday,17:45,VR Experience,Hip-Hop,Day Pass,12,4.7,Bus,39.35
+25-34,Saturday,12:45,Food Court,Dance,VIP,11,3.9,Bike,49.43
+25-34,Friday,14:15,Gaming Zone,Rock,Weekend,13,3.6,Walk,46.39
+45+,Saturday,10:30,Emerging Artists Tent,Hip Hop,Day Pass,19,3.8,Train,33.52
+25-34,Saturday,13:30,Indie Arena,Hip Hop,Day Pass,31,3.2,Bus,16.67
+25-34,Sunday,18:15,Hip Hop Hub,Dance,Standard,12,4,Bus,47.6
+45+,Sunday,14:45,Dance Dome,Hip-Hop,VIP,49,4.6,Bike,39.12
+25-34,Sunday,11:30,Gaming Zone,Electronic,Standard,17,3.5,Walk,41.67
+16-18,Sunday,10:15,Dance Dome,Hip-Hop,Standard,35,4.3,Bike,27.11
+19-24,Sunday,12:45,Hip Hop Hub,Electronic,Day Pass,22,5,Bus,40.04
+35-44,Saturday,16:45,Gaming Zone,Pop,Standard,21,4.5,Train,34.78
+13-15,Saturday,17:15,Hip Hop Hub,Indie,Standard,19,4.1,Bike,43.76
+13-15,Friday,13:00,Main Stage,Electronic,Weekend,23,4.1,Bus,50.96
+16-18,Saturday,12:45,Indie Arena,Electronic,VIP,29,4.7,Train,80.76
+16-18,Friday,16:15,Indie Arena,Hip Hop,VIP,11,4.6,Bike,45.3
+19-24,Saturday,13:00,Gaming Zone,Indie,VIP,47,3.6,Car,26.89
+45+,Saturday,13:30,Hip Hop Hub,Indie,Weekend,25,2.8,Bike,32.54
+16-18,Sunday,12:45,Gaming Zone,Pop,Day Pass,11,4.2,Walk,48.15
+45+,Saturday,13:30,Main Stage,Electronic,Day Pass,45,4.7,Bus,31.62
+25-34,Friday,16:00,Gaming Zone,Hip-Hop,Weekend,10,4.4,Train,18.24
+45+,Saturday,13:15,Hip Hop Hub,Hip-Hop,VIP,44,4.8,Car,33.55
+35-44,Sunday,14:30,Emerging Artists Tent,Pop,Weekend,4,4.9,Train,39.94
+35-44,Friday,13:45,Main Stage,Dance,Weekend,39,3.1,Walk,31.21
+25-34,Saturday,12:15,Main Stage,Electronic,Weekend,18,4.1,Bus,33.9
+45+,Sunday,13:00,Main Stage,Dance,Day Pass,34,3.5,Walk,39.44
+25-34,Saturday,15:00,Main Stage,Pop,Weekend,18,4.4,Bus,54.81
+25-34,Saturday,15:30,Main Stage,Dance,Standard,9,3.2,Walk,65
+25-34,Sunday,14:15,Hip Hop Hub,Hip-Hop,Weekend,20,3.7,Bike,69.92
+13-15,Friday,10:00,Dance Dome,Indie,Standard,38,4.8,Train,43.22
+45+,Sunday,12:45,Dance Dome,Hip-Hop,Day Pass,54,5,Walk,37.52
+25-34,Sunday,12:45,Hip Hop Hub,Electronic,Day Pass,25,4.5,Bus,66.64
+19-24,Friday,13:45,Dance Dome,Dance,Standard,42,4.5,Bus,61.05
+16-18,Saturday,18:30,Main Stage,Rock,Standard,3,3.4,Bike,5.29
+16-18,Friday,12:00,Main Stage,Rock,VIP,15,4.5,Walk,69.04
+16-18,Friday,15:15,Hip Hop Hub,Electronic,Weekend,18,5,Train,17.16
+16-18,Sunday,14:30,Gaming Zone,Dance,Weekend,4,4.1,Train,48.91
+16-18,Friday,16:15,Main Stage,Electronic,Weekend,17,2.9,Car,40.4
+13-15,Friday,11:45,Indie Arena,Hip-Hop,Day Pass,7,4.5,Bike,48.6
+35-44,Sunday,13:00,Indie Arena,Dance,Standard,22,3.8,Walk,22.93
+25-34,Saturday,14:00,Main Stage,Indie,Day Pass,17,4.7,Car,24.26
+35-44,Saturday,17:00,Gaming Zone,Rock,VIP,22,,Car,27.73
+35-44,Friday,14:30,Dance Dome,Hip Hop,Weekend,37,3.5,Bike,32.03
+35-44,Saturday,13:00,Gaming Zone,Hip-Hop,VIP,20,5,Bike,42.63
+25-34,Saturday,12:30,Emerging Artists Tent,Indie,Standard,12,4.2,Bus,39.98
+25-34,Saturday,14:30,VR Experience,Hip-Hop,Standard,16,4.5,Car,55.64
+16-18,Sunday,11:00,Hip Hop Hub,Rock,Standard,13,3.8,Walk,37.05
+45+,Sunday,14:00,Dance Dome,Electronic,Day Pass,20,3.2,Car,66.6
+16-18,Sunday,14:30,Main Stage,Hip Hop,VIP,31,4,Bike,52.38
+35-44,Friday,11:30,Main Stage,Rock,VIP,20,5,Bike,62.15
+45+,Sunday,18:00,Hip Hop Hub,Hip-Hop,Weekend,16,3.5,Car,13.08
+13-15,Friday,14:30,Gaming Zone,Rock,VIP,19,3.6,Train,16.4
+13-15,Saturday,13:15,Hip Hop Hub,Pop,VIP,24,3.5,Bike,72.37
+35-44,Saturday,13:30,Dance Dome,Rock,Standard,57,4.1,Car,68.64
+25-34,Friday,15:00,Hip Hop Hub,Rock,Day Pass,18,3.6,Bike,69.42
+19-24,Saturday,13:15,Emerging Artists Tent,Pop,Day Pass,34,3.5,Car,38.57
+13-15,Saturday,14:45,Indie Arena,Rock,VIP,10,3.3,Bike,58.67
+16-18,Sunday,11:15,Dance Dome,Dance,Weekend,53,3.3,Bus,52.13
+35-44,Saturday,10:45,Main Stage,Indie,VIP,12,3.8,Walk,31.34
+45+,Saturday,14:30,Main Stage,Electronic,Standard,11,4.1,Bike,27.04
+25-34,Friday,17:30,Hip Hop Hub,Hip Hop,Day Pass,20,4.1,Bus,37.7
+25-34,Friday,10:30,Main Stage,Hip Hop,Weekend,10,3.8,Car,55.6
+13-15,Saturday,11:45,Hip Hop Hub,Hip Hop,Day Pass,22,3.5,Bus,43.79
+13-15,Sunday,12:15,Main Stage,Hip-Hop,VIP,24,3.1,Bus,51.78
+19-24,Saturday,18:15,Main Stage,Dance,VIP,12,4.4,Train,28.26
+45+,Saturday,15:00,Main Stage,Electronic,Day Pass,3,3.1,Bike,42.87
+45+,Sunday,15:45,Hip Hop Hub,Hip Hop,Weekend,20,3.6,Bus,53.49
+19-24,Friday,11:45,Hip Hop Hub,Electronic,Standard,4,4.1,Bus,20.2
+19-24,Saturday,13:45,Main Stage,Rock,Standard,24,4.1,Car,26.51
+45+,Saturday,13:45,Hip Hop Hub,Electronic,Standard,26,4.7,Bike,31.62
+35-44,Sunday,14:15,Dance Dome,Indie,VIP,44,3.4,Car,51.54
+35-44,Saturday,15:30,Food Court,Pop,VIP,29,2.6,Car,27.66
+16-18,Friday,13:45,Indie Arena,Hip Hop,Weekend,34,4,Bus,48.68
+45+,Sunday,13:30,Hip Hop Hub,Pop,Weekend,25,4.2,Car,39.2
+45+,Saturday,14:45,Main Stage,Hip-Hop,VIP,27,4.3,Bus,48.08
+45+,Friday,14:30,Dance Dome,Hip-Hop,Day Pass,34,3.8,Train,34.21
+19-24,Saturday,17:30,Indie Arena,Hip-Hop,VIP,21,3.8,Walk,47.22
+16-18,Friday,14:30,Main Stage,Rock,VIP,34,4.6,Bus,36.13
+13-15,Sunday,13:15,Food Court,Dance,Weekend,39,3.9,Car,5.31
+35-44,Saturday,14:00,Hip Hop Hub,Electronic,VIP,9,3,Walk,35.67
+25-34,Saturday,12:15,Hip Hop Hub,Pop,Weekend,18,5,Train,47.88
+19-24,Sunday,14:45,Main Stage,Dance,Day Pass,16,4.6,Train,5
+25-34,Saturday,17:45,Indie Arena,Rock,Day Pass,19,4.6,Train,15.39
+45+,Sunday,15:15,Gaming Zone,Pop,Day Pass,27,4.3,Bus,34.52
+16-18,Saturday,11:00,Main Stage,Electronic,Weekend,23,5,Bike,45.27
+25-34,Sunday,12:45,Main Stage,Dance,Weekend,19,3.8,Car,26.7
+19-24,Saturday,13:30,Main Stage,Pop,VIP,36,3.6,Car,43.29
+13-15,Saturday,11:30,Emerging Artists Tent,Dance,Weekend,14,4.4,Bike,48.01
+13-15,Saturday,12:45,Dance Dome,Pop,Standard,46,3.8,Bus,37.14
+16-18,Friday,12:45,Main Stage,Rock,Weekend,10,3.8,Car,48.79
+25-34,Friday,13:45,Main Stage,Electronic,Standard,36,3.5,Walk,57.65
+19-24,Saturday,14:30,Dance Dome,Hip Hop,VIP,48,4.3,Walk,75.78
+13-15,Saturday,14:00,Indie Arena,Rock,Standard,11,3.4,Bike,9.98
+45+,Sunday,10:45,Food Court,Rock,Standard,29,4.5,Bus,41
+19-24,Sunday,13:00,Emerging Artists Tent,Hip-Hop,VIP,32,3.4,Car,86.02
+25-34,Saturday,13:15,Emerging Artists Tent,Hip-Hop,Day Pass,31,4.2,Train,55.06
+13-15,Sunday,11:45,Main Stage,Dance,VIP,21,4.2,Car,27.77
+25-34,Saturday,13:45,Food Court,Hip Hop,Weekend,33,5,Car,66.22
+45+,Sunday,12:30,Gaming Zone,Pop,Weekend,30,3.8,Bus,24.19
+19-24,Friday,13:45,Hip Hop Hub,Indie,VIP,28,4.1,Bike,61.7
+25-34,Saturday,13:30,Emerging Artists Tent,Hip-Hop,Standard,16,5,Bike,39.16
+19-24,Saturday,15:30,Dance Dome,Pop,Weekend,34,3.5,Bus,12.21
+25-34,Saturday,14:15,Hip Hop Hub,Rock,Standard,24,4.1,Bus,18.78
+25-34,Saturday,13:00,Main Stage,Hip-Hop,Weekend,19,3.9,Walk,72.04
+45+,Sunday,14:00,Main Stage,Hip Hop,Day Pass,15,3.2,Car,37.58
+13-15,Friday,12:30,Dance Dome,Hip Hop,VIP,35,,Bike,41.02
+19-24,Sunday,13:00,Hip Hop Hub,Hip Hop,Day Pass,28,4.5,Bus,75.28
+25-34,Saturday,12:00,Main Stage,Dance,Day Pass,27,3.9,Walk,22.08
+19-24,Friday,15:45,Main Stage,Hip Hop,Day Pass,38,4.1,Train,42.25
+25-34,Friday,16:45,Main Stage,Hip-Hop,Standard,17,4.2,Bus,39.4
+16-18,Saturday,14:30,Gaming Zone,Electronic,VIP,13,3.8,Bus,41.41
+25-34,Saturday,11:15,Emerging Artists Tent,Dance,Standard,13,3.7,Bus,43.92
+13-15,Saturday,13:15,Hip Hop Hub,Pop,Weekend,27,5,Bike,5
+35-44,Sunday,14:45,Emerging Artists Tent,Electronic,Standard,26,4.8,Train,5
+19-24,Sunday,14:45,Indie Arena,Hip Hop,VIP,15,3.9,Walk,16.66
+13-15,Saturday,12:15,Dance Dome,Electronic,Standard,31,3.4,Walk,73.54
+19-24,Friday,12:30,VR Experience,Dance,Weekend,25,4.9,Car,54.99
+35-44,Saturday,14:30,Main Stage,Rock,Standard,8,,Walk,50.81
+45+,Saturday,14:15,Main Stage,Hip Hop,Weekend,8,4.5,Walk,37.67
+35-44,Friday,16:00,Main Stage,Hip-Hop,Weekend,15,4.5,Train,50
+35-44,Sunday,13:00,Indie Arena,Hip-Hop,Weekend,27,4.8,Bus,22.54
+45+,Saturday,15:45,Main Stage,Pop,Standard,22,4.5,Train,36.43
+19-24,Saturday,13:15,Dance Dome,Dance,Weekend,52,3.3,Bus,58.63
+19-24,Sunday,12:30,Indie Arena,Pop,VIP,16,3.8,Bike,60.88
+25-34,Friday,13:15,Main Stage,Rock,Day Pass,24,3.3,Train,13.98
+19-24,Sunday,17:30,VR Experience,Hip-Hop,VIP,22,3.3,Train,73.59
+13-15,Saturday,13:45,Gaming Zone,Indie,Standard,13,5,Bike,45.8
+13-15,Saturday,18:15,Hip Hop Hub,Pop,Weekend,17,3.8,Bike,49.18
+13-15,Saturday,16:45,Main Stage,Pop,Day Pass,17,4.8,Train,44.06
+13-15,Sunday,14:45,Dance Dome,Indie,VIP,39,3.9,Bus,40.97
+35-44,Saturday,11:45,Emerging Artists Tent,Rock,Standard,20,3.1,Train,17.73
+16-18,Sunday,13:30,Indie Arena,Rock,VIP,35,4.2,Walk,38.69
+19-24,Saturday,13:00,Main Stage,Hip-Hop,Day Pass,30,4.3,Walk,32.28
+19-24,Saturday,14:15,Dance Dome,Hip Hop,VIP,31,4.2,Bike,24.39
+35-44,Sunday,15:30,Hip Hop Hub,Hip Hop,Day Pass,21,3.1,Walk,60.52
+25-34,Saturday,15:30,Dance Dome,Pop,Weekend,41,4.3,Car,59.69
+25-34,Saturday,12:15,Hip Hop Hub,Hip Hop,VIP,31,4.7,Walk,8.86
+16-18,Saturday,14:45,Main Stage,Hip-Hop,Standard,7,3.7,Walk,42.47
+16-18,Sunday,11:00,Dance Dome,Indie,Day Pass,42,3.7,Train,45.36
+45+,Saturday,15:45,Gaming Zone,Hip-Hop,Standard,11,3.7,Train,16.68
+16-18,Saturday,14:45,Indie Arena,Rock,Day Pass,10,3.3,Walk,24.43
+16-18,Saturday,13:30,Hip Hop Hub,Dance,Weekend,38,3.5,Walk,89.38
+16-18,Saturday,17:30,Emerging Artists Tent,Hip-Hop,Day Pass,21,4.2,Bus,26.55
+45+,Saturday,14:30,Main Stage,Hip Hop,Day Pass,23,3.8,Bike,44.2
+45+,Sunday,18:15,Main Stage,Rock,Standard,38,4,Bus,62.69
+35-44,Sunday,14:45,Main Stage,Electronic,Weekend,12,4.1,Walk,73.87
+35-44,Saturday,12:15,Main Stage,Hip-Hop,VIP,12,5,Train,54.74
+16-18,Friday,13:45,Main Stage,Electronic,Standard,25,4.5,Walk,59.51
+19-24,Sunday,12:45,Indie Arena,Dance,Weekend,22,3.2,Bus,28.91
+35-44,Saturday,17:00,Hip Hop Hub,Dance,Standard,16,4.1,Train,53.17
+25-34,Saturday,16:00,Food Court,Indie,VIP,19,3.3,Bus,48.84
+19-24,Sunday,10:00,Gaming Zone,Rock,Day Pass,22,4.4,Walk,61.45
+19-24,Saturday,16:15,Gaming Zone,Indie,VIP,24,4.4,Car,40.74
+45+,Saturday,15:30,Hip Hop Hub,Pop,Weekend,4,4.4,Bus,45.74
+25-34,Saturday,15:15,Hip Hop Hub,Hip-Hop,Day Pass,20,3.3,Walk,22.54
+25-34,Saturday,13:00,Main Stage,Dance,Weekend,38,4.1,Train,54.27
+19-24,Friday,13:45,Emerging Artists Tent,Rock,Standard,30,4.1,Bus,58.89
+19-24,Saturday,14:00,Hip Hop Hub,Indie,VIP,13,4.2,Bike,33.68
+19-24,Saturday,17:30,Hip Hop Hub,Hip-Hop,Weekend,14,3.9,Walk,46
+35-44,Friday,18:45,Main Stage,Hip-Hop,Weekend,14,4.9,Bike,25.9
+35-44,Sunday,17:15,Emerging Artists Tent,Hip-Hop,Standard,16,3.8,Walk,68.05
+13-15,Saturday,14:00,Gaming Zone,Pop,VIP,19,4.7,Walk,15.26
+45+,Saturday,12:45,Main Stage,Dance,Day Pass,20,4.6,Car,43.48
+25-34,Sunday,13:00,Indie Arena,Hip Hop,Day Pass,38,3.8,Walk,67.37
+19-24,Friday,13:30,Hip Hop Hub,Indie,Standard,48,3.9,Train,33.98
+13-15,Saturday,10:30,Hip Hop Hub,Hip Hop,Standard,29,5,Bike,32.59
+45+,Friday,13:15,Emerging Artists Tent,Hip-Hop,Day Pass,26,3.9,Bus,17.8
+45+,Sunday,13:45,Dance Dome,Hip-Hop,VIP,42,3.5,Bus,28.18
+16-18,Friday,18:45,Indie Arena,Hip-Hop,Standard,17,4.2,Car,69.91
+16-18,Sunday,13:45,Indie Arena,Electronic,VIP,22,4.7,Bike,38.15
+25-34,Saturday,12:00,Main Stage,Hip-Hop,Standard,17,4.5,Train,21.79
+45+,Friday,11:00,Dance Dome,Hip-Hop,Standard,41,4.2,Train,50.86
+13-15,Sunday,13:15,Indie Arena,Electronic,VIP,32,5,Walk,30.52
+45+,Sunday,12:30,Hip Hop Hub,Electronic,Weekend,13,3.7,Train,32
+13-15,Saturday,12:15,Dance Dome,Rock,VIP,32,4.8,Bike,67.57
+25-34,Saturday,10:30,VR Experience,Hip-Hop,Weekend,13,3.6,Bike,50.49
+16-18,Saturday,13:15,Emerging Artists Tent,Indie,VIP,25,4.5,Bus,45.65
+25-34,Sunday,12:45,Gaming Zone,Hip Hop,Day Pass,5,5,Walk,74.33
+13-15,Saturday,13:30,Main Stage,Hip-Hop,Day Pass,25,3.9,Bus,47.15
+45+,Friday,14:15,Main Stage,Indie,Standard,20,4.5,Car,78.18
+19-24,Friday,15:15,Indie Arena,Electronic,Weekend,16,3.6,Car,17.17
+25-34,Friday,12:00,Hip Hop Hub,Electronic,VIP,12,4.1,Walk,74.3
+19-24,Sunday,13:15,Indie Arena,Electronic,Day Pass,25,,Bike,41.7
+25-34,Saturday,13:30,Dance Dome,Indie,Standard,59,5,Bike,32.44
+13-15,Sunday,13:15,Dance Dome,Indie,VIP,46,4.7,Train,54.27
+19-24,Friday,14:45,Main Stage,Dance,VIP,32,4.5,Bike,35.53
+25-34,Saturday,12:30,Main Stage,Electronic,Day Pass,22,4.8,Bike,56.77
+25-34,Friday,15:15,Main Stage,Hip Hop,VIP,22,4.7,Walk,63.05
+45+,Sunday,18:00,Emerging Artists Tent,Pop,Standard,29,4.5,Car,38.99
+13-15,Saturday,16:15,Main Stage,Dance,VIP,19,4.8,Walk,27.3
+13-15,Saturday,11:45,Hip Hop Hub,Pop,Day Pass,20,3.9,Car,42.52
+45+,Friday,14:30,Main Stage,Electronic,Day Pass,28,4.2,Train,42.84
+35-44,Friday,11:15,Main Stage,Hip Hop,Weekend,7,4.5,Bus,53.62
+35-44,Saturday,13:30,VR Experience,Indie,VIP,47,3.9,Train,45.94
+45+,Saturday,15:00,Hip Hop Hub,Electronic,Standard,19,5,Car,40.28
+45+,Saturday,13:45,Main Stage,Pop,VIP,32,4.5,Car,45.36
+13-15,Saturday,13:30,Indie Arena,Electronic,Standard,26,4.2,Train,61.33
+45+,Friday,16:45,Main Stage,Pop,Weekend,9,4.2,Walk,29.4
+35-44,Saturday,10:30,Main Stage,Dance,VIP,27,3.2,Bike,31.94
+25-34,Sunday,13:15,Indie Arena,Electronic,Weekend,33,5,Bike,40.82
+13-15,Sunday,12:00,Indie Arena,Rock,Standard,13,5,Bike,15.94
+13-15,Friday,11:45,VR Experience,Rock,Weekend,0,4.4,Bike,32.96
+35-44,Saturday,13:45,Dance Dome,Hip-Hop,Day Pass,41,4.5,Car,46.39
+19-24,Sunday,13:15,Hip Hop Hub,Pop,VIP,25,3.3,Bike,57.7
+13-15,Sunday,14:45,Dance Dome,Pop,Standard,43,4,Bus,75.24
+25-34,Saturday,15:00,Main Stage,Dance,Day Pass,9,3.2,Walk,29.55
+13-15,Saturday,13:00,Main Stage,Hip Hop,Weekend,29,4.2,Bike,37.66
+16-18,Friday,13:00,Hip Hop Hub,Hip Hop,VIP,32,3.3,Bike,67.99
+16-18,Friday,12:30,Indie Arena,Pop,Day Pass,17,4.8,Bus,48.17
+45+,Saturday,13:00,Dance Dome,Dance,Day Pass,53,4.4,Walk,50.06
+19-24,Saturday,13:15,Dance Dome,Indie,Day Pass,55,4.9,Bus,45.54
+45+,Saturday,13:15,Dance Dome,Hip Hop,VIP,55,4,Bike,67.92
+45+,Saturday,18:30,Main Stage,Hip-Hop,Day Pass,12,5,Walk,41.28
+19-24,Sunday,13:30,Emerging Artists Tent,Indie,Standard,18,4.2,Walk,29.74
+13-15,Friday,18:15,Hip Hop Hub,Hip Hop,Day Pass,24,3.7,Train,33.97
+25-34,Saturday,13:00,Emerging Artists Tent,Electronic,Day Pass,14,3.8,Train,5
+25-34,Saturday,12:15,Hip Hop Hub,Electronic,Standard,5,4.6,Bike,56.14
+45+,Sunday,13:45,Indie Arena,Electronic,Day Pass,33,3.5,Walk,41.14
+45+,Friday,18:00,Main Stage,Dance,Weekend,17,3.4,Train,69.06
+25-34,Saturday,10:45,VR Experience,Rock,Standard,25,4,Car,42.48
+25-34,Friday,12:15,Dance Dome,Indie,VIP,39,2.9,Bus,37.55
+13-15,Sunday,13:30,Dance Dome,Pop,VIP,44,3.5,Bus,36.94
+25-34,Saturday,13:15,Indie Arena,Rock,Standard,44,4.5,Bike,31.72
+45+,Sunday,13:00,Dance Dome,Electronic,Standard,54,4.9,Car,58.64
+16-18,Sunday,14:15,Gaming Zone,Hip-Hop,VIP,18,3.7,Walk,54.57
+45+,Friday,14:45,Main Stage,Indie,VIP,21,4.6,Train,53.43
+25-34,Saturday,13:00,Hip Hop Hub,Dance,Day Pass,38,3.8,Bike,65.71
+13-15,Friday,12:30,Emerging Artists Tent,Electronic,Standard,19,5,Walk,29.59
+25-34,Friday,13:45,Main Stage,Hip-Hop,Weekend,43,4.2,Walk,30.27
+25-34,Saturday,13:00,Dance Dome,Electronic,VIP,46,3.9,Bus,49.63
+19-24,Sunday,14:15,Dance Dome,Dance,Standard,42,3.8,Train,41.56
+35-44,Saturday,12:45,Dance Dome,Dance,Day Pass,55,5,Bike,49.85
+19-24,Friday,14:15,Indie Arena,Indie,VIP,18,4.2,Train,53.04
+25-34,Saturday,13:00,Gaming Zone,Pop,VIP,21,3.9,Train,11.97
+25-34,Sunday,18:45,Dance Dome,Indie,Day Pass,41,4.5,Bike,33.3
+16-18,Friday,14:15,Main Stage,Rock,Weekend,30,3.4,Train,15.64
+35-44,Sunday,14:45,Indie Arena,Pop,Standard,19,4.7,Bus,72.31
+13-15,Sunday,15:30,Indie Arena,Electronic,Day Pass,14,4.7,Walk,41.31
+25-34,Friday,13:15,Main Stage,Pop,Weekend,28,4.6,Bus,53.74
+16-18,Sunday,11:00,Emerging Artists Tent,Dance,Weekend,5,5,Walk,66.84
+16-18,Saturday,12:15,Emerging Artists Tent,Electronic,Standard,12,4.3,Walk,50.89
+19-24,Saturday,13:15,Dance Dome,Hip-Hop,Weekend,52,3.8,Walk,29.91
+25-34,Saturday,16:00,Main Stage,Electronic,Standard,17,4.8,Bus,51.78
+19-24,Sunday,11:15,Main Stage,Hip-Hop,VIP,15,4.6,Bike,5
+25-34,Saturday,14:30,Hip Hop Hub,Indie,Standard,27,3.1,Car,35.48
+19-24,Saturday,15:30,Indie Arena,Indie,Standard,9,3.3,Car,62.89
+35-44,Sunday,13:30,Gaming Zone,Electronic,Day Pass,26,4.3,Train,41.16
+19-24,Sunday,15:45,Main Stage,Electronic,Weekend,21,4.1,Walk,18.91
+13-15,Saturday,14:45,Emerging Artists Tent,Hip-Hop,Standard,25,3.8,Car,13.98
+16-18,Saturday,16:00,Main Stage,Electronic,Day Pass,14,5,Bike,57.3
+45+,Friday,18:15,Food Court,Dance,Weekend,15,3.9,Train,36.21
+13-15,Sunday,16:00,Hip Hop Hub,Rock,Weekend,34,4.3,Train,49.74
+45+,Friday,14:15,Dance Dome,Pop,Standard,46,4.2,Car,37.34
+13-15,Friday,11:15,Indie Arena,Indie,Standard,16,4.1,Bus,41.33
+13-15,Sunday,18:45,Hip Hop Hub,Indie,VIP,23,4.1,Bike,55.19
+16-18,Friday,15:00,Dance Dome,Rock,Day Pass,37,4.1,Train,6.03
+35-44,Saturday,14:00,Indie Arena,Pop,VIP,25,4.3,Bike,59.96
+45+,Saturday,12:15,Gaming Zone,Hip Hop,Day Pass,0,5,Train,39.49
+19-24,Friday,11:00,Hip Hop Hub,Indie,Day Pass,26,3.5,Bus,53.03
+35-44,Sunday,12:00,Main Stage,Hip Hop,Weekend,9,3.7,Car,76.45
+35-44,Sunday,14:30,Main Stage,Hip Hop,VIP,16,4.2,Bike,57.66
+16-18,Saturday,11:15,Indie Arena,Pop,Day Pass,21,4.2,Walk,48.57
+16-18,Friday,16:00,Food Court,Rock,Day Pass,37,4.1,Walk,45.62
+13-15,Saturday,14:15,Emerging Artists Tent,Electronic,Standard,26,4.8,Walk,63.37
+25-34,Friday,12:00,Gaming Zone,Electronic,Weekend,23,3.4,Walk,71.4
+35-44,Sunday,13:45,Main Stage,Hip Hop,VIP,20,4.3,Bus,28.42
+35-44,Friday,11:15,Food Court,Dance,Weekend,17,4.3,Bike,47.78
+45+,Saturday,15:00,Dance Dome,Indie,VIP,41,5,Car,50.16
+13-15,Friday,17:00,Indie Arena,Hip Hop,Weekend,16,4.7,Train,63.41
+35-44,Friday,14:00,Main Stage,Rock,Weekend,8,4.5,Train,54.62
+13-15,Saturday,15:30,Hip Hop Hub,Pop,Weekend,15,4.9,Bike,39.3
+19-24,Saturday,11:00,Indie Arena,Hip Hop,Standard,19,4,Bike,42.28
+35-44,Sunday,12:15,Main Stage,Pop,Standard,9,3.2,Train,70.7
+19-24,Sunday,10:00,Main Stage,Indie,Day Pass,11,3.5,Train,5
+45+,Friday,18:00,Indie Arena,Hip-Hop,Day Pass,12,3.3,Train,71.56
+35-44,Saturday,13:30,Main Stage,Pop,Weekend,38,3.7,Car,82.54
+13-15,Saturday,17:15,Main Stage,Hip Hop,Day Pass,25,3.9,Car,5
+25-34,Sunday,16:30,Dance Dome,Hip Hop,Standard,56,3.3,Bus,12.38
+25-34,Friday,14:30,Hip Hop Hub,Dance,Weekend,26,5,Walk,66.92
+16-18,Sunday,18:15,Hip Hop Hub,Hip Hop,VIP,22,4.5,Car,57.36
+13-15,Sunday,10:30,Hip Hop Hub,Hip-Hop,Weekend,24,4.3,Car,43.88
+16-18,Sunday,13:30,Main Stage,Hip Hop,Day Pass,29,3.6,Bike,36.95
+13-15,Sunday,18:15,Hip Hop Hub,Pop,VIP,4,4,Walk,24.21
+35-44,Saturday,16:45,Food Court,Pop,Standard,9,4.2,Walk,67.06
+25-34,Friday,15:00,Hip Hop Hub,Pop,VIP,25,3.2,Train,24.19
+19-24,Saturday,16:45,Hip Hop Hub,Hip-Hop,Weekend,25,,Bike,37.96
+35-44,Saturday,11:15,Main Stage,Electronic,Standard,22,3.5,Train,43.9
+19-24,Friday,13:30,Dance Dome,Hip Hop,VIP,39,3.7,Bike,47.76
+45+,Saturday,12:00,Main Stage,Electronic,Weekend,5,4.4,Walk,41.65
+16-18,Friday,16:30,Main Stage,Hip-Hop,Weekend,22,4.2,Bike,66.55
+13-15,Saturday,14:30,Emerging Artists Tent,Dance,Day Pass,19,3.8,Bike,44.2
+16-18,Saturday,14:00,Indie Arena,Electronic,Standard,22,4.1,Car,42.73
+25-34,Friday,15:15,Main Stage,Electronic,Weekend,12,3.7,Car,16.75
+16-18,Saturday,12:00,Main Stage,Pop,Day Pass,31,3.4,Train,29.53
+13-15,Friday,16:30,Main Stage,Indie,VIP,12,4.6,Walk,36.69
+25-34,Saturday,14:45,Main Stage,Hip-Hop,VIP,27,3.7,Bus,47.02
+13-15,Friday,12:30,Dance Dome,Dance,VIP,31,5,Bus,20.62
+25-34,Saturday,16:45,Main Stage,Rock,VIP,20,4.5,Bike,49.45
+35-44,Friday,16:15,Hip Hop Hub,Electronic,Standard,16,4,Bike,42.79
+35-44,Sunday,13:45,Dance Dome,Hip Hop,Weekend,48,4.7,Bike,81.79
+19-24,Saturday,10:15,Main Stage,Electronic,Standard,13,3.3,Bike,40.41
+16-18,Saturday,15:15,Food Court,Pop,VIP,38,3.6,Bus,71.5
+35-44,Saturday,15:00,Emerging Artists Tent,Dance,Day Pass,31,3.8,Bus,52.24
+19-24,Sunday,18:15,Main Stage,Hip Hop,Weekend,31,3.9,Walk,38.34
+25-34,Friday,14:15,Indie Arena,Dance,Weekend,13,3.5,Train,30.31
+35-44,Saturday,11:15,Hip Hop Hub,Pop,Day Pass,8,4.1,Car,28.14
+19-24,Saturday,14:15,Dance Dome,Dance,Standard,39,3.2,Car,47.96
+35-44,Friday,14:15,Emerging Artists Tent,Electronic,Weekend,24,2.9,Car,48.73
+19-24,Saturday,17:45,Hip Hop Hub,Rock,Weekend,27,3.4,Train,72.11
+45+,Sunday,15:45,Emerging Artists Tent,Indie,Weekend,21,3.7,Train,41
+16-18,Sunday,14:30,Main Stage,Hip Hop,Day Pass,22,4.1,Bus,51.7
+35-44,Sunday,13:15,Hip Hop Hub,Hip-Hop,Day Pass,22,4.2,Walk,16.55
+25-34,Friday,14:15,Hip Hop Hub,Pop,VIP,17,3.6,Bus,28.76
+45+,Sunday,12:30,Main Stage,Pop,Weekend,27,4.8,Bike,52.96
+13-15,Friday,12:00,Dance Dome,Electronic,Standard,29,3.9,Car,63.84
+25-34,Saturday,15:15,Gaming Zone,Indie,Weekend,19,5,Walk,49.08
+13-15,Saturday,15:15,Main Stage,Pop,Weekend,19,3.9,Car,44.4
+16-18,Saturday,18:00,Dance Dome,Indie,Standard,36,4.5,Walk,59.22
+25-34,Sunday,18:30,Hip Hop Hub,Hip Hop,Standard,11,3.3,Bike,8.95
+19-24,Sunday,12:45,Main Stage,Pop,VIP,22,3.4,Train,5
+16-18,Saturday,14:30,Hip Hop Hub,Rock,Standard,21,5,Car,41.89
+13-15,Saturday,14:45,Main Stage,Rock,Day Pass,24,4.1,Car,40.22
+16-18,Saturday,14:45,Main Stage,Pop,VIP,25,3.9,Bus,46.81
+25-34,Sunday,13:00,Dance Dome,Indie,Day Pass,52,3.7,Bus,59.86
+19-24,Friday,14:15,Dance Dome,Indie,VIP,36,3.6,Bike,51.66
+35-44,Friday,13:30,Main Stage,Rock,Standard,22,4.1,Train,41.84
+35-44,Sunday,14:00,Hip Hop Hub,Electronic,Day Pass,26,4.4,Walk,41.55
+35-44,Friday,11:45,Emerging Artists Tent,Indie,Day Pass,24,4.9,Walk,52.04
+45+,Sunday,13:00,Dance Dome,Electronic,Standard,50,3.3,Walk,22.83
+25-34,Saturday,13:15,Main Stage,Electronic,VIP,27,3.7,Train,38.63
+45+,Sunday,15:15,Main Stage,Pop,Day Pass,18,4.4,Train,40.73
+13-15,Sunday,14:30,Dance Dome,Hip-Hop,Standard,41,4.1,Bike,6.44
+13-15,Saturday,14:30,Indie Arena,Electronic,Day Pass,10,4,Car,20.23
+13-15,Saturday,12:00,Gaming Zone,Hip Hop,Weekend,22,5,Walk,63.94
+35-44,Sunday,16:30,Dance Dome,Indie,Day Pass,36,5,Car,44.68
+45+,Friday,13:45,Main Stage,Rock,VIP,27,3.7,Car,36.56
+19-24,Sunday,17:30,Main Stage,Electronic,Weekend,14,4.2,Bus,44.89
+16-18,Sunday,16:00,Food Court,Dance,Weekend,18,4.4,Bike,63.43
+16-18,Sunday,13:45,Hip Hop Hub,Pop,Day Pass,37,3.2,Train,5
+19-24,Sunday,13:45,Emerging Artists Tent,Electronic,Standard,37,3.3,Walk,37.95
+35-44,Sunday,11:45,Main Stage,Electronic,Standard,8,3,Train,51.75
+13-15,Friday,16:00,Main Stage,Indie,Weekend,24,3.8,Train,5
+45+,Saturday,15:45,Hip Hop Hub,Pop,Standard,13,4.3,Train,15.38
+35-44,Saturday,14:15,VR Experience,Indie,Weekend,19,4.1,Bus,52.43
+13-15,Friday,16:00,Main Stage,Indie,VIP,18,3.5,Walk,63.54
+16-18,Sunday,12:15,Hip Hop Hub,Hip-Hop,Weekend,16,4.1,Bike,25.2
+45+,Saturday,16:00,Indie Arena,Dance,VIP,14,3.6,Walk,38.89
+45+,Sunday,12:30,Hip Hop Hub,Hip-Hop,Weekend,31,3.3,Bike,12.96
+19-24,Sunday,16:45,Main Stage,Indie,Day Pass,29,4,Walk,29.96
+35-44,Friday,13:30,Indie Arena,Hip Hop,Weekend,38,3.7,Bus,74.87
+19-24,Saturday,13:30,Food Court,Hip-Hop,Weekend,35,3.8,Bus,80.83
+16-18,Saturday,18:30,Main Stage,Hip Hop,Standard,13,4.5,Walk,47.39
+25-34,Saturday,13:15,Hip Hop Hub,Hip-Hop,Weekend,40,5,Bus,42.58
+16-18,Sunday,13:00,Hip Hop Hub,Hip Hop,Weekend,23,4.4,Train,29.8
+19-24,Saturday,14:45,Gaming Zone,Hip-Hop,Weekend,34,4.2,Train,35.42
+16-18,Sunday,16:15,Main Stage,Indie,Weekend,19,3.3,Walk,24.51
+19-24,Sunday,12:30,Hip Hop Hub,Dance,VIP,27,3.7,Bus,23.16
+25-34,Saturday,16:30,Main Stage,Rock,Standard,22,4.8,Bike,54.94
+35-44,Friday,14:00,Indie Arena,Dance,Standard,25,3.6,Bike,16.41
+19-24,Saturday,13:15,Main Stage,Dance,Day Pass,42,3.9,Walk,37.49
+16-18,Sunday,18:15,Dance Dome,Hip-Hop,Standard,48,4.4,Bike,50.21
+25-34,Saturday,18:30,Hip Hop Hub,Pop,Weekend,35,3.7,Train,58.7
+13-15,Sunday,12:15,Indie Arena,Electronic,VIP,18,4.3,Walk,69.51
+13-15,Saturday,13:45,VR Experience,Indie,Standard,34,4.4,Walk,61.31
+35-44,Friday,13:00,Gaming Zone,Electronic,VIP,27,3.6,Car,23.19
+19-24,Saturday,14:15,Main Stage,Rock,VIP,2,5,Car,22.14
+19-24,Saturday,14:15,Main Stage,Pop,Weekend,16,3.9,Bike,47.53
+16-18,Sunday,14:30,Dance Dome,Hip-Hop,Weekend,44,4.6,Bike,31.5
+45+,Saturday,12:45,Main Stage,Dance,VIP,16,4.3,Train,37.52
+45+,Sunday,14:15,Main Stage,Hip-Hop,Standard,30,4.4,Bike,55.23
+45+,Sunday,12:00,Hip Hop Hub,Pop,Standard,23,4.8,Car,45.26
+19-24,Friday,11:45,Dance Dome,Hip Hop,Day Pass,27,4.3,Train,30.28
+13-15,Friday,14:00,Dance Dome,Hip-Hop,Weekend,33,4.5,Walk,64.29
+13-15,Saturday,12:00,Indie Arena,Hip Hop,Weekend,18,4.3,Car,72.64
+35-44,Sunday,13:15,Emerging Artists Tent,Electronic,VIP,31,5,Bus,52.18
+45+,Sunday,13:00,Indie Arena,Dance,Day Pass,15,4.6,Bus,48.86
+35-44,Friday,10:00,Gaming Zone,Electronic,Day Pass,28,4.5,Train,39.51
+19-24,Sunday,15:00,Hip Hop Hub,Pop,VIP,8,4,Bike,26.69
+16-18,Sunday,13:45,Main Stage,Electronic,Standard,25,4.5,Bus,72.06
+13-15,Saturday,14:45,Hip Hop Hub,Pop,Standard,21,3.4,Train,50
+19-24,Saturday,12:30,Gaming Zone,Hip Hop,Standard,27,3.7,Bus,39.59
+19-24,Sunday,12:45,Dance Dome,Indie,Day Pass,38,3.6,Bike,53.67
+45+,Sunday,14:15,Main Stage,Hip-Hop,Standard,17,4.4,Train,26.03
+25-34,Friday,17:45,Emerging Artists Tent,Hip-Hop,VIP,14,4.5,Walk,35.29
+45+,Saturday,13:00,Gaming Zone,Electronic,VIP,43,3.9,Bike,46.04
+19-24,Sunday,11:45,Dance Dome,Pop,Weekend,45,3.2,Car,10.31
+19-24,Sunday,14:15,Food Court,Hip-Hop,Standard,5,4.9,Bike,32.07
+25-34,Saturday,12:30,Hip Hop Hub,Hip-Hop,VIP,38,3.8,Walk,45.32
+35-44,Sunday,14:00,Hip Hop Hub,Dance,Day Pass,30,5,Bike,79.11
+19-24,Sunday,11:45,Dance Dome,Rock,Standard,47,4.7,Walk,52.67
+25-34,Friday,14:45,Emerging Artists Tent,Pop,Day Pass,24,3.8,Walk,27.27
+45+,Saturday,16:45,Dance Dome,Indie,Standard,37,4,Car,33.84
+35-44,Saturday,10:00,Emerging Artists Tent,Electronic,Weekend,23,4.7,Walk,43.59
+13-15,Saturday,14:45,VR Experience,Rock,VIP,29,3.4,Bike,38.51
+45+,Saturday,15:45,Hip Hop Hub,Rock,Day Pass,12,3,Car,40.51
+45+,Friday,14:00,Dance Dome,Electronic,Weekend,37,5,Walk,53.35
+16-18,Saturday,14:00,Gaming Zone,Indie,Day Pass,9,5,Car,63.98
+16-18,Saturday,12:00,VR Experience,Indie,Day Pass,22,4,Train,24.73
+45+,Sunday,11:45,Main Stage,Hip-Hop,Standard,15,4.8,Bike,75.92
+35-44,Saturday,14:15,VR Experience,Pop,Standard,30,3.8,Walk,21.85
+16-18,Sunday,16:45,Gaming Zone,Electronic,VIP,19,3,Train,47.82
+25-34,Friday,14:30,Indie Arena,Indie,VIP,16,3.8,Bus,13.3
+16-18,Saturday,13:30,Indie Arena,Dance,Day Pass,34,3.8,Walk,20.94
+19-24,Sunday,15:30,Emerging Artists Tent,Hip Hop,VIP,0,4.1,Train,73.9
+45+,Friday,14:30,Gaming Zone,Dance,VIP,31,3.8,Walk,31.16
+25-34,Saturday,14:00,Emerging Artists Tent,Hip Hop,Day Pass,21,3.5,Walk,47.43
+25-34,Saturday,16:00,Indie Arena,Pop,VIP,24,4.8,Car,40.2
+19-24,Saturday,12:15,Food Court,Hip-Hop,VIP,16,3.6,Car,27.12
+13-15,Saturday,13:00,Dance Dome,Indie,VIP,48,4.3,Walk,58.44
+25-34,Saturday,13:30,Hip Hop Hub,Pop,Day Pass,23,5,Bike,37.12
+13-15,Sunday,18:30,VR Experience,Pop,Weekend,17,3.7,Train,5
+45+,Saturday,15:45,Emerging Artists Tent,Hip-Hop,Weekend,25,4.5,Walk,36.94
+45+,Saturday,14:15,Main Stage,Dance,Standard,18,4.4,Train,13.87
+19-24,Sunday,15:00,Dance Dome,Indie,Weekend,33,4.6,Train,19.42
+16-18,Friday,16:00,Dance Dome,Hip-Hop,Standard,40,3.3,Train,50.4
+35-44,Sunday,14:30,Indie Arena,Hip Hop,Weekend,17,3.1,Car,62.97
+13-15,Sunday,13:15,VR Experience,Hip Hop,VIP,24,3.6,Bike,45.61
+45+,Saturday,13:30,Main Stage,Dance,Weekend,39,3.5,Bus,43.11
+45+,Saturday,12:45,Food Court,Electronic,Standard,21,4.5,Car,45.18
+19-24,Saturday,13:15,VR Experience,Hip-Hop,Day Pass,27,3.6,Car,43.55
+19-24,Saturday,14:30,Main Stage,Hip Hop,Day Pass,9,2.3,Bike,49.86
+13-15,Friday,16:15,Dance Dome,Pop,VIP,45,2.7,Walk,23.82
+16-18,Saturday,14:15,Hip Hop Hub,Electronic,Day Pass,22,5,Car,42.37
+45+,Friday,15:45,Hip Hop Hub,Pop,VIP,12,4,Car,66.75
+19-24,Saturday,13:00,Main Stage,Dance,Standard,24,3.6,Walk,33.31
+25-34,Sunday,17:45,Dance Dome,Hip-Hop,Day Pass,30,4.2,Bus,71.24
+13-15,Friday,14:00,Hip Hop Hub,Hip Hop,Standard,20,3.9,Car,36.75
+35-44,Saturday,13:30,Emerging Artists Tent,Rock,Standard,17,4.6,Bus,40.6
+25-34,Sunday,13:45,Emerging Artists Tent,Pop,VIP,28,5,Walk,47.38
+19-24,Friday,15:30,VR Experience,Dance,Weekend,11,3.8,Car,62.67
+35-44,Saturday,14:00,Main Stage,Hip Hop,Day Pass,18,3.2,Walk,58.55
+19-24,Saturday,11:15,Hip Hop Hub,Hip-Hop,VIP,12,5,Bike,61.44
+35-44,Sunday,16:15,Main Stage,Dance,Weekend,14,4.9,Train,43.22
+25-34,Friday,14:00,Gaming Zone,Hip Hop,Standard,24,4.4,Bus,26.77
+19-24,Saturday,12:15,Hip Hop Hub,Indie,Weekend,12,4.7,Train,35.97
+19-24,Saturday,12:30,Hip Hop Hub,Dance,Day Pass,14,3.5,Bike,49.62
+19-24,Saturday,14:15,Indie Arena,Rock,Day Pass,34,3.5,Train,42.44
+25-34,Friday,12:15,Hip Hop Hub,Hip-Hop,Weekend,29,4.1,Bus,50.14
+19-24,Friday,15:45,Indie Arena,Rock,Day Pass,9,4.4,Walk,38.63
+16-18,Friday,14:00,Emerging Artists Tent,Electronic,VIP,25,4.8,Bus,88.61
+35-44,Sunday,14:00,Gaming Zone,Electronic,Standard,22,4.3,Walk,45.5
+19-24,Saturday,15:15,Gaming Zone,Hip Hop,Day Pass,15,4.3,Train,36.68
+35-44,Saturday,12:30,Main Stage,Hip Hop,Standard,19,4.9,Bike,23.88
+35-44,Saturday,10:15,Emerging Artists Tent,Electronic,VIP,27,4.9,Walk,39.87
+19-24,Friday,12:15,Hip Hop Hub,Indie,Standard,1,3.7,Train,65.35
+45+,Sunday,12:30,Dance Dome,Pop,VIP,37,3.5,Walk,32.91
+13-15,Sunday,13:45,Gaming Zone,Pop,Weekend,36,4.4,Car,37.7
+35-44,Sunday,13:30,Emerging Artists Tent,Rock,VIP,27,3.9,Bike,25.4
+16-18,Saturday,13:00,Indie Arena,Indie,Day Pass,42,3.9,Bus,63.91
+35-44,Sunday,13:45,Gaming Zone,Pop,VIP,42,4.7,Bike,34.23
+16-18,Friday,11:30,Main Stage,Dance,Weekend,21,4.1,Walk,25.73
+45+,Sunday,11:15,Dance Dome,Rock,Standard,40,3.4,Bike,63.38
+13-15,Saturday,13:15,Hip Hop Hub,Indie,VIP,26,4.2,Car,47.1
+35-44,Friday,14:15,Hip Hop Hub,Pop,VIP,15,4.5,Car,33.45
+45+,Friday,17:45,Hip Hop Hub,Hip Hop,Standard,24,3.3,Bus,44.27
+16-18,Sunday,12:45,Gaming Zone,Dance,Day Pass,33,3.5,Walk,29.8
+19-24,Friday,14:15,Hip Hop Hub,Hip Hop,VIP,22,4.2,Bus,48.31
+16-18,Sunday,14:00,Main Stage,Indie,Standard,21,4.5,Car,61.97
+13-15,Friday,16:45,Emerging Artists Tent,Hip Hop,VIP,21,4,Bike,54.11
+16-18,Sunday,14:00,Main Stage,Hip-Hop,Standard,33,4,Bike,24.46
+16-18,Saturday,13:00,Hip Hop Hub,Indie,Day Pass,38,4,Bike,5
+25-34,Saturday,15:00,Dance Dome,Rock,VIP,44,3.8,Car,40.37
+45+,Saturday,16:45,Main Stage,Pop,Standard,20,4.2,Walk,54.77
+19-24,Saturday,13:45,Hip Hop Hub,Hip-Hop,Day Pass,26,4.4,Bus,37.33
+25-34,Friday,13:30,Main Stage,Hip Hop,Weekend,35,4.5,Walk,25.16
+35-44,Saturday,14:15,Dance Dome,Electronic,Day Pass,46,3.8,Train,56.55
+19-24,Saturday,14:30,Food Court,Hip Hop,Day Pass,20,5,Train,37.98
+16-18,Sunday,14:15,Dance Dome,Hip-Hop,Standard,35,4.1,Train,36.54
+13-15,Saturday,15:00,Main Stage,Hip-Hop,Standard,24,3.1,Train,23.03
+19-24,Saturday,14:00,Main Stage,Dance,Standard,9,4.7,Walk,72.79
+19-24,Friday,13:45,Hip Hop Hub,Hip Hop,Standard,29,4,Train,43.26
+35-44,Saturday,13:15,Gaming Zone,Electronic,Weekend,39,3.5,Train,46.29
+13-15,Friday,14:15,Hip Hop Hub,Hip-Hop,Weekend,25,4.4,Train,45.41
+25-34,Saturday,18:00,Food Court,Electronic,Weekend,26,2.5,Bike,54.2
+13-15,Saturday,12:00,Hip Hop Hub,Pop,Weekend,12,3,Walk,51.2
+25-34,Sunday,13:30,Main Stage,Dance,Day Pass,40,4,Walk,59.15
+19-24,Friday,12:00,Indie Arena,Hip Hop,Weekend,30,4.9,Car,71.52
+35-44,Sunday,18:30,Hip Hop Hub,Indie,Day Pass,23,4.1,Train,13.16
+13-15,Sunday,18:45,Hip Hop Hub,Hip Hop,Day Pass,16,3.6,Car,81.08
+19-24,Saturday,13:15,Hip Hop Hub,Dance,Day Pass,28,4.2,Bus,51.93
+25-34,Saturday,10:30,Main Stage,Pop,Weekend,18,5,Car,30.79
+19-24,Saturday,12:30,Dance Dome,Hip Hop,VIP,39,3.7,Train,18.24
+16-18,Saturday,12:15,Gaming Zone,Dance,VIP,13,4.1,Train,34.27
+45+,Sunday,13:00,Main Stage,Pop,Day Pass,24,3.3,Walk,40.5
+35-44,Friday,16:00,Emerging Artists Tent,Rock,Weekend,5,4.6,Bike,43.48
+35-44,Sunday,16:30,Indie Arena,Electronic,Weekend,6,3.9,Bike,28.46
+25-34,Friday,14:00,Indie Arena,Indie,Standard,20,4.9,Walk,8.25
+45+,Saturday,16:15,Indie Arena,Pop,Day Pass,18,4,Bus,54.08
+19-24,Saturday,10:15,Dance Dome,Pop,Weekend,39,,Walk,36.26
+35-44,Sunday,12:30,Main Stage,Indie,Weekend,11,4.7,Bus,42.38
+19-24,Friday,13:45,Hip Hop Hub,Rock,Day Pass,45,,Bus,29.25
+19-24,Saturday,14:15,Emerging Artists Tent,Hip-Hop,VIP,5,3,Walk,13.49
+16-18,Saturday,13:15,Emerging Artists Tent,Hip-Hop,Day Pass,32,4.4,Car,13.54
+19-24,Friday,13:30,Emerging Artists Tent,Rock,Standard,37,3.8,Bike,44.64
+45+,Friday,12:15,Emerging Artists Tent,Indie,Standard,30,4.6,Bike,37.17
+19-24,Sunday,12:30,Indie Arena,Electronic,Weekend,10,2.8,Car,29.06
+45+,Saturday,13:15,Hip Hop Hub,Hip-Hop,VIP,28,3.5,Bus,39.64
+13-15,Saturday,14:45,Emerging Artists Tent,Indie,Day Pass,18,4,Walk,30.3
+19-24,Saturday,14:15,Gaming Zone,Hip-Hop,Day Pass,19,4.4,Walk,22.37
+16-18,Saturday,16:00,Main Stage,Rock,Weekend,29,4,Bus,42.34
+19-24,Saturday,14:45,Main Stage,Indie,Day Pass,23,4.2,Bike,59.16
+19-24,Friday,16:15,Hip Hop Hub,Hip-Hop,Standard,20,3.7,Train,48.51
+35-44,Friday,11:00,VR Experience,Indie,Standard,8,4.2,Car,41.4
+16-18,Sunday,13:00,Main Stage,Hip Hop,Standard,28,4,Bike,8.13
+16-18,Saturday,12:30,Dance Dome,Dance,VIP,33,4.2,Car,44.88
+35-44,Friday,13:30,Gaming Zone,Indie,Weekend,21,4.9,Walk,26.41
+45+,Saturday,18:15,Hip Hop Hub,Indie,Day Pass,25,4.4,Walk,30.37
+13-15,Saturday,14:30,Indie Arena,Dance,Day Pass,32,3.4,Bus,58.54
+16-18,Saturday,12:30,Main Stage,Hip Hop,Weekend,26,3.7,Bus,67.06
+19-24,Saturday,10:45,VR Experience,Indie,Standard,15,4.3,Bike,46.69
+25-34,Sunday,14:00,Indie Arena,Dance,Day Pass,16,4.6,Bike,56.28
+19-24,Friday,14:45,Emerging Artists Tent,Dance,Standard,4,4.9,Bike,12.08
+35-44,Saturday,13:30,Main Stage,Hip-Hop,Weekend,38,4.8,Bike,22.36
+25-34,Friday,11:15,Main Stage,Hip-Hop,Day Pass,14,3.4,Bus,38.13
+35-44,Sunday,13:30,Main Stage,Pop,Standard,27,4.6,Train,65.59
+13-15,Sunday,13:15,Hip Hop Hub,Hip-Hop,VIP,41,3.8,Car,38.23
+25-34,Friday,13:30,Dance Dome,Electronic,Weekend,36,3.6,Bike,59.37
+13-15,Saturday,10:00,Emerging Artists Tent,Dance,Weekend,30,3.4,Bike,31.34
+25-34,Friday,13:15,Gaming Zone,Rock,Standard,29,4.3,Car,27.43
+16-18,Sunday,14:45,Emerging Artists Tent,Indie,Standard,21,3.8,Train,41.74
+19-24,Saturday,15:15,Indie Arena,Hip-Hop,Weekend,22,4.1,Train,34.15
+19-24,Saturday,10:00,Main Stage,Hip-Hop,VIP,17,4,Bus,35.34
+45+,Sunday,16:15,Food Court,Dance,Day Pass,15,5,Bus,52.1
+13-15,Friday,15:00,Dance Dome,Dance,Standard,35,4.5,Walk,35.99
+16-18,Sunday,13:15,Dance Dome,Pop,VIP,59,4.3,Bike,40.07
+16-18,Friday,14:00,Main Stage,Hip-Hop,Standard,21,3.2,Train,21.72
+45+,Saturday,13:30,Emerging Artists Tent,Indie,VIP,20,4.2,Car,73.19
+25-34,Saturday,13:15,Main Stage,Pop,Day Pass,47,4.5,Walk,51.02
+19-24,Saturday,14:15,Indie Arena,Hip Hop,Weekend,3,3.8,Bike,27.82
+25-34,Saturday,16:15,Main Stage,Dance,Weekend,13,4,Bus,33.5
+35-44,Saturday,13:45,Hip Hop Hub,Pop,Weekend,14,4.5,Walk,22.69
+25-34,Friday,14:45,Main Stage,Hip-Hop,VIP,19,5,Walk,25.45
+45+,Saturday,13:30,Main Stage,Hip Hop,Standard,12,3.9,Car,61.82
+16-18,Sunday,11:00,Main Stage,Indie,Standard,33,3.4,Car,50.94
+35-44,Saturday,16:45,Indie Arena,Hip-Hop,Weekend,14,4,Car,89.6
+45+,Saturday,14:00,Main Stage,Dance,Day Pass,5,4.3,Car,50.42
+19-24,Saturday,14:30,Indie Arena,Indie,Standard,26,4.2,Walk,47.54
+16-18,Saturday,10:00,Emerging Artists Tent,Pop,Standard,14,4.3,Car,35.82
+16-18,Sunday,14:15,Main Stage,Hip-Hop,VIP,22,3.9,Walk,48.79
+19-24,Sunday,13:00,Emerging Artists Tent,Hip Hop,Day Pass,29,4.8,Bike,41.07
+19-24,Sunday,12:15,Indie Arena,Hip Hop,VIP,3,4.9,Walk,25.7
+19-24,Sunday,13:30,Gaming Zone,Hip Hop,Weekend,24,3.7,Bike,66.74
+35-44,Sunday,13:30,Hip Hop Hub,Hip Hop,VIP,12,5,Bike,61.01
+25-34,Sunday,17:30,Dance Dome,Indie,Day Pass,39,4.1,Car,47.14
+13-15,Sunday,18:00,Indie Arena,Rock,Weekend,22,4.5,Train,52
+35-44,Friday,13:30,Gaming Zone,Hip Hop,VIP,30,4,Car,39.28
+16-18,Friday,13:15,Main Stage,Hip Hop,VIP,28,4.8,Bus,52.68
+45+,Sunday,11:45,Indie Arena,Dance,Standard,0,4.5,Bus,45.51
+13-15,Sunday,12:00,Hip Hop Hub,Rock,Day Pass,17,3.9,Car,62.23
+25-34,Sunday,17:30,Dance Dome,Electronic,Day Pass,45,3.6,Car,49.33
+25-34,Sunday,12:00,Hip Hop Hub,Hip-Hop,Standard,10,3.3,Bus,30.72
+16-18,Saturday,13:15,Dance Dome,Hip-Hop,VIP,56,4.7,Car,51.24
+35-44,Saturday,18:45,Emerging Artists Tent,Hip Hop,Standard,23,,Train,30.45
+25-34,Saturday,15:15,Main Stage,Pop,Standard,21,4.6,Walk,55.58
+16-18,Saturday,11:45,Emerging Artists Tent,Dance,Day Pass,27,4.5,Walk,48.33
+35-44,Friday,13:15,Indie Arena,Hip-Hop,VIP,38,4.1,Train,26.13
+13-15,Friday,15:30,Hip Hop Hub,Hip Hop,Standard,16,3.7,Bike,29.85
+13-15,Saturday,13:30,Dance Dome,Hip-Hop,Weekend,48,3.6,Train,36.46
+13-15,Sunday,14:45,Hip Hop Hub,Indie,VIP,2,4.2,Train,42.02
+16-18,Saturday,12:00,Main Stage,Pop,VIP,11,4.5,Bus,58.88
+13-15,Friday,14:00,Dance Dome,Indie,Weekend,25,3.6,Train,28.16
+45+,Sunday,12:30,Indie Arena,Hip Hop,VIP,10,4.6,Car,38.51
+19-24,Saturday,17:00,Main Stage,Pop,VIP,15,2.9,Walk,53.44
+19-24,Saturday,13:00,Main Stage,Hip-Hop,Weekend,20,4.1,Car,46.99
+35-44,Friday,16:45,Main Stage,Indie,Standard,28,3.3,Bus,5
+25-34,Saturday,14:00,Main Stage,Hip Hop,Standard,19,5,Car,64.3
+16-18,Friday,13:30,Indie Arena,Hip-Hop,Standard,31,3.8,Bus,56.53
+19-24,Saturday,13:30,Main Stage,Hip Hop,Standard,22,4.4,Bus,51.1
+16-18,Sunday,16:00,VR Experience,Rock,VIP,26,5,Bus,49.06
+45+,Sunday,14:00,Hip Hop Hub,Hip Hop,VIP,13,4.1,Bike,10.16
+25-34,Friday,12:30,Gaming Zone,Rock,VIP,12,3.9,Train,32.57
+45+,Saturday,14:15,Gaming Zone,Rock,VIP,19,3.6,Bike,62.18
+16-18,Sunday,18:15,Hip Hop Hub,Hip Hop,Weekend,18,4.1,Car,36.1
+16-18,Saturday,17:00,Main Stage,Electronic,Standard,19,4.6,Bus,26.39
+45+,Sunday,13:45,Dance Dome,Hip-Hop,Weekend,44,3.9,Train,17.77
+35-44,Sunday,11:15,Main Stage,Hip Hop,Weekend,11,3.8,Walk,57.74
+19-24,Saturday,12:15,Main Stage,Pop,Standard,20,4.2,Bike,57.32
+16-18,Friday,16:45,Hip Hop Hub,Rock,Day Pass,16,4.3,Bike,40.14
+13-15,Saturday,12:15,Main Stage,Electronic,Weekend,20,3.8,Bike,5
+16-18,Friday,14:15,Emerging Artists Tent,Pop,Day Pass,16,5,Walk,58.67
+25-34,Saturday,13:45,Gaming Zone,Indie,Standard,37,4.8,Walk,43.6
+35-44,Sunday,13:30,Dance Dome,Hip-Hop,Standard,51,3.7,Walk,36.31
+35-44,Friday,13:00,Gaming Zone,Dance,Day Pass,34,4.8,Car,39.49
+25-34,Saturday,13:00,Main Stage,Indie,Weekend,26,4.1,Bus,52.82
+25-34,Saturday,13:00,Hip Hop Hub,Dance,Day Pass,18,2.7,Car,32.09
+25-34,Sunday,11:15,Dance Dome,Rock,Standard,28,3.8,Train,39.34
+19-24,Saturday,16:15,Gaming Zone,Pop,Weekend,14,5,Train,47.88
+19-24,Sunday,11:00,Hip Hop Hub,Hip-Hop,Standard,20,4.5,Walk,21.5
+13-15,Sunday,14:15,Dance Dome,Indie,VIP,46,4.1,Bus,54.07
+16-18,Saturday,14:15,Main Stage,Dance,Standard,9,3.2,Bike,56.72
+13-15,Saturday,15:45,Main Stage,Dance,VIP,21,3.6,Train,26.35
+25-34,Friday,15:00,Indie Arena,Electronic,Standard,27,3.4,Walk,71.57
+13-15,Sunday,12:45,Indie Arena,Indie,Standard,10,4.5,Train,36.08
+13-15,Sunday,12:15,Main Stage,Dance,Weekend,22,3.8,Car,39.07
+13-15,Friday,10:30,Dance Dome,Pop,Standard,38,3.5,Bike,55.33
+45+,Sunday,12:30,Hip Hop Hub,Hip-Hop,VIP,13,4,Bike,24.1
+19-24,Sunday,13:00,Main Stage,Rock,Weekend,12,4,Bike,85.43
+13-15,Sunday,15:00,Main Stage,Dance,Weekend,24,4.1,Bus,37.27
+35-44,Saturday,13:15,Hip Hop Hub,Pop,Standard,30,4.4,Bike,20.75
+19-24,Sunday,14:30,Dance Dome,Electronic,Weekend,46,4.5,Walk,54.93
+35-44,Saturday,14:15,Hip Hop Hub,Indie,Day Pass,21,4.1,Bike,54.11
+13-15,Sunday,16:15,Hip Hop Hub,Dance,Standard,22,3.9,Car,31.68
+25-34,Saturday,15:15,Emerging Artists Tent,Indie,Standard,18,5,Bus,19.7
+45+,Saturday,15:15,Main Stage,Dance,Weekend,6,4.2,Bus,42.92
+45+,Sunday,13:30,Emerging Artists Tent,Pop,Weekend,31,4.2,Bus,37.98
+19-24,Saturday,14:00,Emerging Artists Tent,Dance,Weekend,29,3.1,Bike,27.09
+25-34,Sunday,15:15,Indie Arena,Hip-Hop,Weekend,17,3.1,Bike,38.83
+35-44,Sunday,13:00,Emerging Artists Tent,Rock,Weekend,43,,Walk,46.15
+19-24,Saturday,12:30,Emerging Artists Tent,Electronic,Standard,7,3.7,Train,35.25
+16-18,Saturday,10:45,Hip Hop Hub,Electronic,Day Pass,15,,Train,52.04
+45+,Saturday,16:30,Hip Hop Hub,Rock,Standard,9,4.2,Bus,50.97
+19-24,Saturday,13:15,Dance Dome,Electronic,VIP,59,5,Walk,23.73
+25-34,Saturday,11:00,Emerging Artists Tent,Pop,Standard,11,3.3,Bike,37.79
+35-44,Sunday,12:30,Gaming Zone,Hip-Hop,Weekend,21,4.7,Bus,40.63
+25-34,Friday,16:15,Main Stage,Pop,Day Pass,15,4.2,Walk,26.97
+13-15,Friday,13:00,Hip Hop Hub,Hip Hop,Weekend,46,3.1,Bike,45.33
+19-24,Sunday,11:30,Main Stage,Electronic,VIP,34,4.1,Bus,38.58
+13-15,Friday,13:30,Emerging Artists Tent,Hip-Hop,Weekend,27,4,Train,66.71
+35-44,Friday,11:00,Main Stage,Rock,Weekend,0,5,Bus,16.37
+13-15,Friday,14:30,Hip Hop Hub,Dance,Weekend,15,3.8,Walk,52.59
+45+,Sunday,14:00,Main Stage,Indie,Standard,5,4.4,Car,78.44
+35-44,Saturday,11:45,Main Stage,Hip Hop,Day Pass,7,4.2,Walk,30.08
+35-44,Saturday,13:15,Hip Hop Hub,Hip-Hop,Standard,33,4.1,Bike,30.45
+45+,Saturday,11:45,Main Stage,Rock,Day Pass,21,5,Bike,38.56
+16-18,Friday,12:30,Gaming Zone,Indie,Weekend,23,3.3,Bus,24.78
+25-34,Saturday,10:45,Main Stage,Indie,VIP,21,5,Bus,48.4
+45+,Sunday,14:15,Indie Arena,Indie,Standard,15,4.1,Bus,19.49
+35-44,Saturday,11:30,Indie Arena,Indie,Day Pass,22,4.6,Train,33.86
+16-18,Saturday,14:45,Dance Dome,Rock,Day Pass,34,4.3,Bike,34.14
+13-15,Saturday,13:15,Main Stage,Hip-Hop,Day Pass,29,5,Car,37.55
+19-24,Saturday,13:00,Emerging Artists Tent,Dance,Day Pass,27,3.7,Car,55.4
+45+,Saturday,14:45,Dance Dome,Hip-Hop,Standard,36,3.7,Car,65.78
+16-18,Friday,12:00,Emerging Artists Tent,Hip-Hop,Day Pass,29,3.7,Walk,8.4
+19-24,Saturday,14:45,Main Stage,Hip-Hop,Weekend,26,3.7,Walk,56.23
+13-15,Sunday,14:45,Hip Hop Hub,Rock,Standard,2,4.6,Walk,20.2
+19-24,Sunday,13:15,Gaming Zone,Pop,Standard,35,4.1,Car,24.83
+13-15,Sunday,15:30,Main Stage,Rock,VIP,14,4.5,Bike,43.91
+25-34,Sunday,13:30,Hip Hop Hub,Indie,Day Pass,34,5,Walk,13.84
+19-24,Friday,12:15,Main Stage,Indie,Day Pass,30,4.2,Train,25.82
+45+,Saturday,16:15,Main Stage,Pop,Standard,7,4,Train,58.59
+13-15,Sunday,13:45,Food Court,Dance,VIP,28,5,Bike,15.88
+35-44,Sunday,16:45,Hip Hop Hub,Indie,Day Pass,17,3.3,Walk,48.55
+13-15,Sunday,13:15,Main Stage,Hip Hop,Day Pass,37,3.8,Train,5
+35-44,Sunday,12:30,Main Stage,Pop,Day Pass,19,4.4,Bus,49.28
+35-44,Friday,13:00,Main Stage,Hip-Hop,Weekend,39,3.5,Bike,54.24
+45+,Saturday,13:00,Main Stage,Hip-Hop,Standard,39,3,Walk,47.75
+13-15,Sunday,13:00,Gaming Zone,Hip Hop,Day Pass,25,4.1,Bike,48.26
+19-24,Saturday,13:30,Dance Dome,Electronic,Weekend,46,3.7,Train,42.61
+19-24,Friday,17:30,Hip Hop Hub,Hip Hop,Standard,9,3.4,Bike,54.23
+13-15,Saturday,14:30,Emerging Artists Tent,Hip Hop,Weekend,8,4.5,Bike,50.33
+19-24,Friday,13:30,Main Stage,Hip Hop,Weekend,16,3.7,Bus,63.49
+16-18,Friday,11:15,Gaming Zone,Hip-Hop,Day Pass,10,3.8,Bus,50.32
+35-44,Sunday,12:15,Indie Arena,Electronic,Standard,24,3.9,Bus,31.24
+25-34,Sunday,18:15,Emerging Artists Tent,Electronic,Day Pass,29,5,Train,59.62
+19-24,Saturday,14:15,Main Stage,Hip-Hop,Standard,18,3.6,Bus,27.05
+19-24,Sunday,11:15,Indie Arena,Indie,Day Pass,22,4.4,Walk,67.23
+35-44,Friday,14:45,Indie Arena,Dance,Day Pass,23,3.2,Car,60.94
+45+,Saturday,15:45,Hip Hop Hub,Hip Hop,Standard,10,3.9,Car,46.5
+19-24,Sunday,14:45,Hip Hop Hub,Hip-Hop,Weekend,33,5,Bus,52.92
+45+,Saturday,11:45,Indie Arena,Hip-Hop,VIP,16,4.4,Walk,57.98
+45+,Sunday,13:15,Dance Dome,Pop,Standard,47,5,Car,46.14
+16-18,Friday,11:00,Hip Hop Hub,Rock,Weekend,21,4.5,Bus,49.59
+45+,Friday,10:00,Main Stage,Hip Hop,VIP,24,3.7,Walk,31.95
+16-18,Saturday,14:00,Main Stage,Hip Hop,Day Pass,9,4.4,Walk,56.02
+19-24,Sunday,12:00,Hip Hop Hub,Rock,Day Pass,21,5,Car,41.9
+45+,Saturday,17:30,Emerging Artists Tent,Hip-Hop,Weekend,23,3.4,Bus,35.03
+13-15,Friday,11:00,Dance Dome,Rock,Weekend,43,4.6,Bus,36.71
+45+,Friday,11:15,Hip Hop Hub,Dance,Day Pass,17,3.2,Car,35.57
+25-34,Friday,15:15,Hip Hop Hub,Pop,Weekend,25,4.4,Car,51.01
+25-34,Friday,11:30,Emerging Artists Tent,Pop,VIP,18,4.1,Car,30.11
+25-34,Sunday,14:30,Main Stage,Rock,Standard,23,4.4,Walk,50.86
+45+,Sunday,15:45,Dance Dome,Electronic,Standard,33,2.8,Walk,61.75
+19-24,Friday,13:45,Main Stage,Hip Hop,Weekend,26,3.6,Bus,54.48
+19-24,Saturday,14:00,Dance Dome,Electronic,Standard,34,4.7,Bike,53.11
+25-34,Sunday,13:15,Main Stage,Pop,VIP,35,3.3,Bus,63.81
+25-34,Saturday,16:30,Indie Arena,Hip-Hop,VIP,20,3.9,Train,44.58
+35-44,Friday,10:15,Indie Arena,Pop,Weekend,3,4.3,Bike,23.47
+13-15,Saturday,16:45,VR Experience,Pop,Weekend,7,3.2,Car,62.03
+45+,Saturday,14:45,Main Stage,Electronic,Day Pass,12,5,Walk,32.36
+25-34,Friday,14:00,Main Stage,Dance,Standard,4,3.4,Bike,64.24
+13-15,Sunday,14:15,Hip Hop Hub,Dance,VIP,16,3.8,Car,44.88
+35-44,Sunday,15:00,Indie Arena,Dance,Standard,22,4.8,Car,68.07
+25-34,Friday,14:15,Main Stage,Dance,Weekend,15,,Bike,34.56
+16-18,Saturday,18:15,Dance Dome,Electronic,Standard,40,3.5,Walk,24.77
+16-18,Friday,11:30,Main Stage,Indie,Weekend,20,4.1,Walk,42.59
+45+,Friday,12:00,Main Stage,Electronic,Day Pass,11,4,Train,25.36
+45+,Friday,13:00,Main Stage,Pop,Weekend,37,4.7,Bike,8.77
+16-18,Saturday,15:45,Hip Hop Hub,Dance,Weekend,10,3.2,Walk,30.3
+35-44,Saturday,12:15,Hip Hop Hub,Pop,VIP,17,3.2,Bike,25.41
+35-44,Saturday,11:30,Dance Dome,Pop,VIP,29,4.2,Train,43.25
+19-24,Saturday,12:15,Main Stage,Indie,VIP,13,4.2,Bus,21.28
+16-18,Sunday,16:45,Gaming Zone,Electronic,VIP,19,3,Train,47.82
+45+,Saturday,15:00,Main Stage,Electronic,Day Pass,3,3.1,Bike,42.87
+25-34,Saturday,10:45,Main Stage,Indie,VIP,21,5,Bus,48.4
+19-24,Saturday,13:00,Main Stage,Hip-Hop,Day Pass,30,4.3,Walk,32.28
+19-24,Saturday,14:15,Main Stage,Hip-Hop,Standard,18,3.6,Bus,27.05
+35-44,Saturday,14:00,Main Stage,Hip Hop,Day Pass,18,3.2,Walk,58.55
+16-18,Saturday,14:30,Hip Hop Hub,Rock,Standard,21,5,Car,41.89
+19-24,Sunday,10:00,Hip Hop Hub,Hip Hop,Weekend,17,3.9,Car,15.39
+19-24,Saturday,12:00,VR Experience,Hip-Hop,VIP,12,3.8,Walk,61.03
+45+,Saturday,14:15,Dance Dome,Indie,VIP,47,3.6,Walk,59.34
+25-34,Saturday,13:00,Dance Dome,Dance,Weekend,53,4.6,Bike,76.14
+16-18,Friday,14:00,Emerging Artists Tent,Dance,Day Pass,23,3.6,Car,22.72
+25-34,Saturday,17:00,Indie Arena,Electronic,Weekend,21,4,Bike,54.85
+19-24,Saturday,15:00,Emerging Artists Tent,Dance,Standard,26,4.1,Walk,22.6
+16-18,Friday,13:45,Dance Dome,Hip-Hop,Standard,44,4.5,Walk,28.85
