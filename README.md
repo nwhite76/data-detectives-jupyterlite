@@ -1,37 +1,201 @@
-# JupyterLite Demo
+# 🎪 Data Detectives: Can Python Save the Festival?
 
-[![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/demo)
+## 🔎 Welcome, Data Detectives!
 
-JupyterLite deployed as a static site to GitHub Pages, for demo purposes.
+You've been hired as a junior data scientist to help **Longitude Festival**.
 
-## ✨ Try it in your browser ✨
+The festival is in trouble!
 
-➡️ **https://jupyterlite.github.io/demo**
+- 📉 Ticket sales are falling.
+- ⏳ Visitors are complaining about long queues.
+- 🎵 Some performances are overcrowded.
+- 💰 The organisers need to make better decisions.
 
-![github-pages](https://user-images.githubusercontent.com/591645/120649478-18258400-c47d-11eb-80e5-185e52ff2702.gif)
+**Your mission is to investigate the festival data, uncover problems and recommend improvements for next year.**
 
-## Requirements
+You'll use Python to explore information, discover patterns and create charts.
 
-JupyterLite is being tested against modern web browsers:
+Don't worry if you've never used Python before. We'll guide you through it!
 
-- Firefox 90+
-- Chromium 89+
+---
 
-## Deploy your JupyterLite website on GitHub Pages
+# 🚀 Getting Started
 
-Check out the guide on the JupyterLite documentation: https://jupyterlite.readthedocs.io/en/latest/quickstart/deploy.html
+## Step 1: Open Your Notebook
 
-## Further Information and Updates
+1. Look at the file list on the left of the screen.
+2. Find `DataDetectivesCanPythonSaveTheFestival.ipynb`.
+3. Double-click the file to open it.
 
-For more info, keep an eye on the JupyterLite documentation:
+This is your **Jupyter Notebook**, where you'll complete your investigation.
 
-- How-to Guides: https://jupyterlite.readthedocs.io/en/latest/howto/index.html
-- Reference: https://jupyterlite.readthedocs.io/en/latest/reference/index.html
+---
 
-This template provides the Pyodide kernel (`jupyterlite-pyodide-kernel`), the JavaScript kernel (`jupyterlite-javascript-kernel`), and the p5 kernel (`jupyterlite-p5-kernel`), along with other
-optional utilities and extensions to make the JupyterLite experience more enjoyable. See the
-[`requirements.txt` file](requirements.txt) for a list of all the dependencies provided.
+## Step 2: Understanding Your Notebook
 
-For a template based on the Xeus kernel, see the [`jupyterlite/xeus-python-demo` repository](https://github.com/jupyterlite/xeus-python-demo)
+Your notebook contains two main types of sections.
 
+### 📝 Instructions
 
+These explain what you need to do, introduce new ideas and ask questions.
+
+Read these carefully before moving on.
+
+### 💻 Python Code
+
+These contain Python instructions that you can run.
+
+For example:
+
+```python
+festival.head()
+```
+
+This command displays the first five rows of the festival dataset.
+
+You don't need to understand every command immediately. You'll learn as you investigate!
+
+---
+
+# ▶️ How to Run Python Code
+
+Running Python code is easy!
+
+1. Click inside a code cell.
+2. Find the **▶ Run** button in the toolbar at the top.
+3. Click ▶ to run the selected cell.
+4. Wait for the result to appear underneath.
+
+You can also press:
+
+**Shift + Enter**
+
+This runs the current cell and moves to the next one.
+
+### 💡 Important!
+
+Run the code cells **in order, starting from the top**.
+
+Some cells depend on information created by earlier cells.
+
+If you skip ahead, your code might not work!
+
+---
+
+# ✏️ Can I Change the Code?
+
+**Yes! In fact, we want you to experiment.**
+
+You can click inside a code cell and change its contents.
+
+For example:
+
+```python
+festival.head()
+```
+
+Try changing it to:
+
+```python
+festival.head(10)
+```
+
+Run the code again.
+
+### ❓ What's Different?
+
+Python now displays the first 10 rows instead of 5!
+
+Experimenting with code is a great way to learn.
+
+---
+
+# 🐛 What If I Get an Error?
+
+Don't panic!
+
+Even experienced programmers make mistakes.
+
+If you see an error message:
+
+1. Read the message carefully.
+2. Check your spelling.
+3. Check that you've included brackets `()` and quotation marks `" "`.
+4. Make sure you've run the earlier code cells.
+5. Try running the code again.
+
+**Remember:** Making mistakes and fixing them is part of programming!
+
+If you're still stuck, ask for help.
+
+---
+
+# 💾 Saving Your Work
+
+JupyterLite can save changes to your notebook in your browser.
+
+To save:
+
+1. Click **File → Save Notebook**.
+2. Alternatively, press **Ctrl + S**.
+
+### ⚠️ Important!
+
+Your work is stored in your browser, not automatically uploaded to your teacher.
+
+If you use a different computer or your browser data is cleared, your saved work might not be available.
+
+Your original festival notebook on GitHub will not be changed.
+
+---
+
+# 📊 Your Investigation
+
+You'll complete five missions:
+
+| Mission | Your Task |
+|---|---|
+| 🔎 Mission 1 | Load and inspect the festival data |
+| 🕵️ Mission 2 | Find missing, incorrect or suspicious information |
+| 🧹 Mission 3 | Clean the dataset |
+| 📊 Mission 4 | Discover what's popular and create charts |
+| 💡 Mission 5 | Recommend improvements to the festival |
+
+### 📝 Remember Your Worksheet!
+
+As you complete each mission:
+
+- Read the questions in your notebook.
+- Run the Python code.
+- Investigate the results.
+- Record your answers on your printed worksheet.
+
+Don't just copy numbers.
+
+**Think about what the results actually mean!**
+
+---
+
+# 🏆 Your Final Challenge
+
+At the end of the session, you'll present your recommendations to the festival organisers.
+
+Complete these statements:
+
+### We recommend...
+
+### This is because the data shows...
+
+### One limitation of our evidence is...
+
+Your recommendations must be supported by evidence from your investigation.
+
+---
+
+# 🎉 Good Luck, Data Detectives!
+
+Remember:
+
+**Good data scientists don't just find answers. They ask questions, challenge information and use evidence to make better decisions.**
+
+Now open your notebook and begin your investigation!
